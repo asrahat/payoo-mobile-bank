@@ -12,7 +12,7 @@ document.getElementById('login-btn')
     // 3-1: true > alert:success > homepage
     if(numberValue == "01338280387" && passValue == "5884"){
         alert('Login Successfully');
-        window.location.assign("/home.html")
+        window.location.assign("home.html")
     }else{
         // 3-2: flase > alert:try again > return
         alert('Try Again');
